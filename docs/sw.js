@@ -34,7 +34,7 @@
 // Served from the app's own directory, so its scope is that directory -- see
 // lib/serviceWorker.ts.
 
-const CONFIG = {"build":"2026-12-30T13:22:37.378Z","entry":"assets/index-AFVO3Q7c.js","precache":["assets/dictionary-DFnZbpCH.txt","assets/index-AFVO3Q7c.js","assets/index-Cl2-36ST.css","assets/sql-wasm-UFUCzYNW.wasm","assets/wordle_words-tcGC1Pgc.txt","favicon-192x192.png","favicon-512x512.png","favicon.png","favicon.svg","index.html","manifest.json"]};
+const CONFIG = {"build":"2026-12-30T14:16:16.664Z","entry":"assets/index-CZDgAXW0.js","precache":["assets/dictionary-DFnZbpCH.txt","assets/index-CZDgAXW0.js","assets/index-Cl2-36ST.css","assets/sql-wasm-UFUCzYNW.wasm","assets/wordle_words-tcGC1Pgc.txt","favicon-192x192.png","favicon-512x512.png","favicon.png","favicon.svg","index.html","manifest.json"]};
 const CACHE_PREFIX = "kanban-shell-";
 const CACHE = CONFIG ? CACHE_PREFIX + CONFIG.build : null;
 // The current build plus the one before it: an open tab on the previous build
